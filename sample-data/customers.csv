@@ -1,0 +1,12 @@
+﻿customer
+gh repo create ai-customer-support-agent --public --source=. --remote=origin --push
+mkdir sample-data
+mkdir dashboards
+
+@"
+customer_id,company_name,industry,arr,plan_type,region,csm_name,nps_score,usage_score,feature_adoption,days_since_activity,payment_status,support_tickets_30d,health_score,churn_risk
+CUST001,Acme Corporation,Technology,150000,Enterprise,North America,Alice Chen,25,35,0.35,21,Late,8,38,HIGH
+CUST002,StartupXYZ Inc,SaaS,25000,Growth,North America,Bob Martinez,30,40,0.42,18,On Time,6,42,HIGH
+CUST003,Global Industries,Manufacturing,500000,Enterprise,Europe,Charlie Wilson,78,92,0.89,1,On Time,1,86,LOW
+CUST004,MidMarket Corp,Retail,120000,Growth,North America,Alice Chen,48,65,0.68,9,On Time,3,61,MEDIUM
+CUST005,Digital Agency Pro,Marketing,45000,Growth,North America,Diana Lee,72,88,0.82,3,On Time,0,80,LOW

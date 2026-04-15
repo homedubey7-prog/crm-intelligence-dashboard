@@ -1,0 +1,20 @@
+﻿{
+  "health_score_weights": {
+    "nps": 0.30,
+    "usage": 0.25,
+    "features": 0.20,
+    "payment": 0.15,
+    "activity": 0.10
+  },
+  "churn_risk_thresholds": {
+    "high": {
+      "health_score": 50,
+      "days_inactive": 14,
+      "support_tickets": 3
+    },
+    "medium": {
+      "health_score": 65,
+      "days_inactive": 7
+    }
+  }
+}
